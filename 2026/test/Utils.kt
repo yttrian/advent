@@ -1,2 +1,2 @@
-fun String.readInput() =
-    Thread.currentThread().contextClassLoader.getResourceAsStream(this)!!.bufferedReader().use { it.readLines() }
+fun readInput(name: String) =
+    Thread.currentThread().contextClassLoader.getResourceAsStream(name)!!.bufferedReader().use { it.readLines() }

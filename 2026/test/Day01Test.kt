@@ -1,7 +1,7 @@
-import org.junit.jupiter.api.Test
+import kotlin.test.Test
 
-class Day1Test {
-    private val day = Day1("Day01.txt".readInput())
+class Day01Test {
+    val day = Day01(readInput("Day01.txt"))
 
     @Test
     fun part1() {
